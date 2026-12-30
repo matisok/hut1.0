@@ -204,6 +204,9 @@ WW=Will Wray
 # 1S star <W>hipper <P>hoto <I>nlinephoto <K>video <N>tripreport <D>link <E>multipitch <A>chievement <B>olts
 # <G>boulder <L>wish <Q>bail <M>indblower <T>bullseye <R>ainy <S>unny <X>suicide <Y>windy <Z>night <F>aid <H>glove
 
+30-12-2026; RU; Kjoekkentrappa; W4; 60ft; lead AX; <1>
+	Axels first ice climb and my first ice lead in years. Not many routes to choose from so this one was the only one free. Ice was good and the setting classy Krokan. We climbed up and down a bit and make a midway belay and rappelled of our self made Abalakow thread which worked great. 
+
 26-04-2026; WL; African Killer Bee; VS 4c; 30m; lead PW; <3S> 
 26-04-2026; WL; Zebrazone; E2 5b; 30m; dnf PW; <3S>
 	Tried but didn't manage. Need more rutine to climb E2 again.
