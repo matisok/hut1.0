@@ -204,6 +204,9 @@ WW=Will Wray
 # 1S star <W>hipper <P>hoto <I>nlinephoto <K>video <N>tripreport <D>link <E>multipitch <A>chievement <B>olts
 # <G>boulder <L>wish <Q>bail <M>indblower <T>bullseye <R>ainy <S>unny <X>suicide <Y>windy <Z>night <F>aid <H>glove
 
+31-12-2026; RU; Julevask; W3; 60ft; lead AX; <1>
+	This climb was a grade up from its normal conditions and thus made it a perfekt W3. Great to see Axel swinging the axes like a pro. Off to sweden afterwards for new years eve celebration.
+	
 30-12-2026; RU; Kjoekkentrappa; W4; 60ft; lead AX; <1>
 	Axels first ice climb and my first ice lead in years. Not many routes to choose from so this one was the only one free. Ice was good and the setting classy Krokan. We climbed up and down a bit and make a midway belay and rappelled of our self made Abalakow thread which worked great. 
 
